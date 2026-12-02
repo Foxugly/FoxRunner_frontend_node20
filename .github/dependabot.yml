@@ -47,6 +47,10 @@ updates:
         versions: [">=5.9.0"]
       - dependency-name: "zone.js"
         versions: [">=0.16.0"]
+      # Les PR de securite (non couvertes par l'ignore des majeures) proposent
+      # Angular 22 : hors de la raison d'etre du depot (Node 20 / Angular 19).
+      - dependency-name: "@angular/*"
+        versions: [">=20.0.0"]
       # @analogjs/vitest-angular 1.x accepte vitest <=4.
       - dependency-name: "vitest"
         versions: [">=5.0.0"]
